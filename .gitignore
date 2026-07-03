@@ -19,6 +19,7 @@ dist-ssr
 
 # 临时文件
 .~*
+test_datas/
 
 # 日志
 *.log
